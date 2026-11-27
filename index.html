@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Ruaha TV — Sauti ya habari, karibu na jamii. Habari za Tanzania na dunia.">
+  <title>Ruaha TV | Habari kwa Wakati</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Ruka kwenda kwenye habari</a>
+
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <p><span class="utility-dot" aria-hidden="true"></span> Habari kwa wakati · Tanzania na dunia</p>
+      <p id="current-date">Ruaha TV</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#mwanzo" aria-label="Ruaha TV mwanzo">
+        <span class="brand-mark" aria-hidden="true"><span>R</span><i>TV</i></span>
+        <span class="brand-copy">
+          <span class="brand-name">RUAHA <b>TV</b></span>
+          <span class="brand-tagline">Sauti ya habari, karibu na jamii</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <button class="icon-button search-trigger" id="search-open" type="button" aria-label="Fungua utafutaji">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        </button>
+        <a class="live-button" href="#matangazo"><span class="live-pulse" aria-hidden="true"></span> TAZAMA LIVE <span aria-hidden="true">↗</span></a>
+        <button class="icon-button menu-trigger" id="menu-open" type="button" aria-label="Fungua menyu" aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="primary-nav" id="primary-nav" aria-label="Menyu kuu">
+    <div class="container nav-inner">
+      <a class="nav-link active" href="#mwanzo">Mwanzo</a>
+      <a class="nav-link" href="#taifa">Taifa</a>
+      <a class="nav-link" href="#mikoa">Mikoa</a>
+      <a class="nav-link" href="#kimataifa">Kimataifa</a>
+      <a class="nav-link" href="#biashara">Biashara</a>
+      <a class="nav-link" href="#michezo">Michezo</a>
+      <a class="nav-link" href="#burudani">Burudani</a>
+      <a class="nav-link" href="#video">Video</a>
+      <a class="nav-link" href="#kuhusu">Kuhusu sisi</a>
+    </div>
+  </nav>
+
+  <section class="breaking-wrap" aria-label="Habari za hivi punde">
+    <div class="container breaking-bar">
+      <span class="breaking-label"><span class="breaking-icon" aria-hidden="true">!</span> HABARI ZA HIVI PUNDE</span>
+      <div class="breaking-track"><p>Weka hapa kichwa cha habari cha dharura au taarifa mpya kutoka Ruaha TV.</p></div>
+      <span class="breaking-live"><span></span> UPDATES</span>
+    </div>
+  </section>
+
+  <main id="main-content" class="container page-content">
+    <section class="lead-section" id="mwanzo" aria-labelledby="lead-heading">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">YANAYOENDELEA</span>
+          <h1 id="lead-heading">Habari kuu</h1>
+        </div>
+        <a class="text-link" href="#habari-karibuni">Habari zote <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="lead-grid">
+        <article class="lead-card story-card" id="taifa" data-category="taifa">
+          <a class="story-image hero-image image-national" href="#taifa" aria-label="Soma habari kuu">
+            <span class="image-kicker">HABARI KUU</span>
+            <span class="image-caption">Picha ya habari kuu</span>
+          </a>
+          <div class="story-body lead-body">
+            <span class="category category-red">Taifa</span>
+            <h2><a href="#taifa">Kichwa cha habari kuu kitawekwa hapa</a></h2>
+            <p class="story-summary">Andika muhtasari mfupi wa habari hii. Badilisha maandishi haya kwa taarifa iliyothibitishwa na timu ya Ruaha TV.</p>
+            <div class="story-meta"><span>Na Ruaha TV</span><span class="meta-separator">·</span><time datetime="2026-11-26">26 Novemba 2026</time><span class="meta-separator">·</span><span>Dakika 3 za kusoma</span></div>
+          </div>
+        </article>
+
+        <div class="side-stories">
+          <article class="side-card story-card" id="mikoa" data-category="mikoa">
+            <a class="story-image side-image image-regional" href="#mikoa" aria-label="Habari za mikoa">
+              <span class="image-caption">Picha ya habari</span>
+            </a>
+            <div class="story-body">
+              <span class="category">Mikoa</span>
+              <h3><a href="#mikoa">Kichwa cha habari ya mkoa kitawekwa hapa</a></h3>
+              <div class="story-meta"><time datetime="2026-11-26">26 Novemba 2026</time><span class="meta-separator">·</span><span>Habari za ndani</span></div>
+            </div>
+          </article>
+          <article class="side-card story-card" id="biashara" data-category="biashara">
+            <a class="story-image side-image image-business" href="#biashara" aria-label="Habari za biashara">
+              <span class="image-caption">Picha ya habari</span>
+            </a>
+            <div class="story-body">
+              <span class="category">Biashara</span>
+              <h3><a href="#biashara">Kichwa cha habari ya biashara kitawekwa hapa</a></h3>
+              <div class="story-meta"><time datetime="2026-11-26">26 Novemba 2026</time><span class="meta-separator">·</span><span>Soko na uchumi</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="content-layout" id="habari-karibuni">
+      <section class="latest-section" aria-labelledby="latest-heading">
+        <div class="section-heading latest-heading-row">
+          <div>
+            <span class="eyebrow">USIKOSE TAARIFA</span>
+            <h2 id="latest-heading">Habari za hivi karibuni</h2>
+          </div>
+          <span class="latest-count">HABARI <b>06</b></span>
+        </div>
+
+        <div class="category-filters" role="group" aria-label="Chuja habari kwa kundi">
+          <button class="filter-chip active" type="button" data-filter="all" aria-pressed="true">Zote</button>
+          <button class="filter-chip" type="button" data-filter="michezo" aria-pressed="false">Michezo</button>
+          <button class="filter-chip" type="button" data-filter="jamii" aria-pressed="false">Jamii</button>
+          <button class="filter-chip" type="button" data-filter="burudani" aria-pressed="false">Burudani</button>
+          <button class="filter-chip" type="button" data-filter="kimataifa" aria-pressed="false">Dunia</button>
+        </div>
+
+        <div class="news-grid" id="news-grid">
+          <article class="news-card story-card" id="michezo" data-category="michezo">
+            <a class="story-image news-image image-sport" href="#michezo" aria-label="Habari za michezo"><span class="image-caption">Picha ya michezo</span></a>
+            <div class="story-body">
+              <span class="category">Michezo</span>
+              <h3><a href="#michezo">Kichwa cha habari za michezo kitawekwa hapa</a></h3>
+              <p class="card-summary">Muhtasari mfupi wa habari utaonekana hapa.</p>
+              <div class="story-meta"><time datetime="2026-11-26">26 Novemba 2026</time><span class="meta-separator">·</span><span>Ruaha TV</span></div>
+            </div>
+          </article>
+          <article class="news-card story-card" data-category="jamii">
+            <a class="story-image news-image image-community" href="#taifa" aria-label="Habari za jamii"><span class="image-caption">Picha ya jamii</span></a>
+            <div class="story-body">
+              <span class="category">Jamii</span>
+              <h3><a href="#taifa">Kichwa cha habari za jamii kitawekwa hapa</a></h3>
+              <p class="card-summary">Muhtasari mfupi wa habari utaonekana hapa.</p>
+              <div class="story-meta"><time datetime="2026-11-26">26 Novemba 2026</time><span class="meta-separator">·</span><span>Ruaha TV</span></div>
+            </div>
+          </article>
+          <article class="news-card story-card" id="burudani" data-category="burudani">
+            <a class="story-image news-image image-entertainment" href="#burudani" aria-label="Habari za burudani"><span class="image-caption">Picha ya burudani</span></a>
+            <div class="story-body">
+              <span class="category">Burudani</span>
+              <h3><a href="#burudani">Kichwa cha habari za burudani kitawekwa hapa</a></h3>
+              <p class="card-summary">Muhtasari mfupi wa habari utaonekana hapa.</p>
+              <div class="story-meta"><time datetime="2026-11-26">26 Novemba 2026</time><span class="meta-separator">·</span><span>Ruaha TV</span></div>
+            </div>
+          </article>
+          <article class="news-card story-card" id="kimataifa" data-category="kimataifa">
+            <a class="story-image news-image image-world" href="#kimataifa" aria-label="Habari za kimataifa"><span class="image-caption">Picha za kimataifa</span></a>
+            <div class="story-body">
+              <span class="category">Dunia</span>
+              <h3><a href="#kimataifa">Kichwa cha habari za kimataifa kitawekwa hapa</a></h3>
+              <p class="card-summary">Muhtasari mfupi wa habari utaonekana hapa.</p>
+              <div class="story-meta"><time datetime="2026-11-26">26 Novemba 2026</time><span class="meta-separator">·</span><span>Ruaha TV</span></div>
+            </div>
+          </article>
+          <article class="news-card story-card" data-category="taifa">
+            <a class="story-image news-image image-national-alt" href="#taifa" aria-label="Habari za taifa"><span class="image-caption">Picha ya taifa</span></a>
+            <div class="story-body">
+              <span class="category">Taifa</span>
+              <h3><a href="#taifa">Kichwa cha habari nyingine kitawekwa hapa</a></h3>
+              <p class="card-summary">Muhtasari mfupi wa habari utaonekana hapa.</p>
+              <div class="story-meta"><time datetime="2026-11-26">26 Novemba 2026</time><span class="meta-separator">·</span><span>Ruaha TV</span></div>
+            </div>
+          </article>
+          <article class="news-card story-card" data-category="mikoa">
+            <a class="story-image news-image image-region-alt" href="#mikoa" aria-label="Habari za mikoa"><span class="image-caption">Picha ya mikoa</span></a>
+            <div class="story-body">
+              <span class="category">Mikoa</span>
+              <h3><a href="#mikoa">Taarifa mpya kutoka mikoani itawekwa hapa</a></h3>
+              <p class="card-summary">Muhtasari mfupi wa habari utaonekana hapa.</p>
+              <div class="story-meta"><time datetime="2026-11-26">26 Novemba 2026</time><span class="meta-separator">·</span><span>Ruaha TV</span></div>
+            </div>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>Hakuna habari katika kundi hili kwa sasa.</p>
+      </section>
+
+      <aside class="sidebar">
+        <section class="live-panel" id="matangazo" aria-labelledby="live-heading">
+          <div class="sidebar-title"><div><span class="eyebrow">USIKOSE MATANGAZO</span><h2 id="live-heading"><span id="video">Ruaha TV Live</span></h2></div><span class="live-status"><i></i> LIVE</span></div>
+          <div class="live-screen">
+            <div class="live-screen-pattern" aria-hidden="true"></div>
+            <div class="live-placeholder-content">
+              <span class="live-brand-mark">R<span>TV</span></span>
+              <span class="live-play" aria-hidden="true">▶</span>
+              <strong>MATANGAZO YA MOJA KWA MOJA</strong>
+              <small>Kiungo cha matangazo kitaongezwa hapa</small>
+            </div>
+          </div>
+          <p class="live-description">Fuatilia taarifa, mijadala na vipindi mbalimbali kupitia matangazo ya Ruaha TV.</p>
+          <a class="outline-button" href="#video">Tazama video <span aria-hidden="true">→</span></a>
+        </section>
+
+        <section class="newsletter-panel">
+          <span class="eyebrow">HABARI KILA WAKATI</span>
+          <h2>Endelea kuwa karibu na habari.</h2>
+          <p>Tembelea Ruaha TV kupata taarifa mpya kutoka Tanzania na duniani.</p>
+          <a href="#mwanzo" class="newsletter-link">Rudi mwanzo <span aria-hidden="true">↗</span></a>
+        </section>
+
+        <section class="popular-panel" aria-labelledby="popular-heading">
+          <div class="sidebar-title"><h2 id="popular-heading">Vikundi vya habari</h2></div>
+          <a class="topic-link" href="#taifa"><span>Taifa</span><span>→</span></a>
+          <a class="topic-link" href="#mikoa"><span>Mikoa</span><span>→</span></a>
+          <a class="topic-link" href="#kimataifa"><span>Kimataifa</span><span>→</span></a>
+          <a class="topic-link" href="#biashara"><span>Biashara</span><span>→</span></a>
+          <a class="topic-link" href="#michezo"><span>Michezo</span><span>→</span></a>
+          <a class="topic-link" href="#burudani"><span>Burudani</span><span>→</span></a>
+          <a class="topic-link" href="#video"><span>Video</span><span>→</span></a>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="kuhusu">
+    <div class="container footer-main">
+      <div class="footer-brand-block">
+        <a class="brand footer-brand" href="#mwanzo">
+          <span class="brand-mark" aria-hidden="true"><span>R</span><i>TV</i></span>
+          <span class="brand-copy"><span class="brand-name">RUAHA <b>TV</b></span><span class="brand-tagline">Sauti ya habari, karibu na jamii</span></span>
+        </a>
+        <p>Taarifa, matukio na simulizi zinazokupa picha ya kinachoendelea karibu na mbali.</p>
+      </div>
+      <div class="footer-column"><h2>Kurasa</h2><a href="#mwanzo">Mwanzo</a><a href="#habari-karibuni">Habari za karibuni</a><a href="#matangazo">Ruaha TV Live</a></div>
+      <div class="footer-column"><h2>Habari</h2><a href="#taifa">Taifa</a><a href="#mikoa">Mikoa</a><a href="#kimataifa">Kimataifa</a><a href="#michezo">Michezo</a></div>
+      <div class="footer-column"><h2>Kuhusu Ruaha TV</h2><p>Sauti ya habari, karibu na jamii.</p><a href="#kuhusu">Wasiliana nasi</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> Ruaha TV. Haki zote zimehifadhiwa.</span><span>Habari kwa wakati · Tanzania na dunia</span></div>
+  </footer>
+
+  <div class="search-overlay" id="search-overlay" hidden>
+    <div class="search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-title">
+      <div class="search-dialog-heading"><h2 id="search-title">Tafuta habari</h2><button class="icon-button" id="search-close" type="button" aria-label="Funga utafutaji">×</button></div>
+      <label class="search-field"><span class="sr-only">Andika neno la kutafuta</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input id="search-input" type="search" placeholder="Tafuta kichwa au kundi la habari..." autocomplete="off"></label>
+      <p class="search-hint">Matokeo yatachujwa kwenye habari zinazoonekana hapa.</p>
+    </div>
+  </div>
+</body>
+</html>
